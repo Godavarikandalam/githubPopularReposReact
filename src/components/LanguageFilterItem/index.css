@@ -1,0 +1,22 @@
+/* Write your CSS here */
+.active-tab {
+  color: #0284c7;
+  border: 1px solid #0284c7;
+  background-color: transparent;
+  padding: 10px;
+  border-radius: 15px;
+  font-family: 'Roboto';
+  font-size: 15px;
+  font-weight: 600;
+  margin-right: 45px;
+}
+
+.tab {
+  border: none;
+  background-color: transparent;
+  margin-right: 45px;
+  font-family: 'Roboto';
+  font-size: 15px;
+  color: #0f172a;
+  font-weight: 600;
+}
